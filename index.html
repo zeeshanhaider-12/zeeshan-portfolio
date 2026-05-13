@@ -1,0 +1,1870 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Muhammad Zeeshan Haider — Software Engineer specializing in scalable backends, NestJS, Node.js, and full-stack development. Rawalpindi, Pakistan."
+    />
+    <meta name="theme-color" content="#00f2ff" />
+    <title>Muhammad Zeeshan Haider | Software Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <div class="scroll-progress" id="scrollProgressBar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Page scroll progress"></div>
+    <canvas class="particles-canvas" id="particlesCanvas" width="800" height="600" aria-hidden="true"></canvas>
+
+    <div class="bg-orbs" aria-hidden="true">
+      <span class="orb orb--1"></span>
+      <span class="orb orb--2"></span>
+      <span class="orb orb--3"></span>
+      <span class="orb orb--4"></span>
+    </div>
+
+    <header class="site-header" id="top">
+      <nav class="nav" aria-label="Primary">
+        <a class="nav__logo" href="#top" aria-label="Muhammad Zeeshan Haider — Portfolio home">
+          <span class="nav__logo-mark" aria-hidden="true">
+            <span class="nav__logo-glyph">Z</span>
+          </span>
+          <span class="nav__logo-text">MZH PORTFOLIO</span>
+        </a>
+        <button
+          type="button"
+          class="nav__toggle"
+          id="navToggle"
+          aria-expanded="false"
+          aria-controls="navMenu"
+          aria-label="Open menu"
+        >
+          <span class="nav__toggle-bar"></span>
+          <span class="nav__toggle-bar"></span>
+          <span class="nav__toggle-bar"></span>
+        </button>
+        <ul class="nav__menu" id="navMenu">
+          <li><a class="nav__link" href="#about">About</a></li>
+          <li><a class="nav__link" href="#tech-stack">Tech stack</a></li>
+          <li><a class="nav__link" href="#skills">Skills</a></li>
+          <li><a class="nav__link" href="#experience">Experience</a></li>
+          <li><a class="nav__link" href="#projects">Projects</a></li>
+          <li><a class="nav__link" href="#education">Education</a></li>
+          <li><a class="nav__link" href="#awards">Awards</a></li>
+          <li><a class="nav__link" href="#volunteering">Leadership</a></li>
+          <li>
+            <a class="nav__link nav__link--cta nav__link--pulse" href="#contact">
+              <span>Let’s talk</span>
+              <svg class="nav__cta-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path fill="currentColor" d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8-8-8z" />
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main" class="page-main">
+      <section class="hero section" id="hero" data-cursor-zone="hero" aria-labelledby="hero-heading">
+        <div class="hero__floor" aria-hidden="true"></div>
+        <div class="container">
+          <div class="hero__grid">
+            <div class="hero__content reveal" data-reveal>
+            <p class="hero__eyebrow">
+              <span class="hero__status" aria-hidden="true"></span>
+              <span class="hero-eyebrow-typewriter-line">
+                <span class="hero-eyebrow-typewriter-inner">
+                  <span id="heroEyebrowTypewriter"></span><span class="hero-eyebrow-typewriter-caret hero__typewriter" aria-hidden="true"></span>
+                </span>
+              </span>
+            </p>
+            <h1 id="hero-heading" class="hero__title hero__title--poster">
+              <span class="hero__line hero__title-head reveal-line">
+                <span class="hero__line--name"
+                  >Muhammad Zeeshan<br /><span class="hero__name-last">Haider</span></span
+                >
+              </span>
+              <span class="hero__line hero-typewriter-line reveal-line">
+                <span class="hero-typewriter-wrap">
+                  <span class="hero-typewriter-prefix">I</span><span id="heroTypewriter"></span><span class="hero-typewriter-caret hero__typewriter" aria-hidden="true"></span>
+                </span>
+              </span>
+              <span class="hero__line hero__line--glow reveal-line">
+                <span class="js-split-chars">scalable</span><span class="hero__spark" aria-hidden="true">⚡</span>
+              </span>
+            </h1>
+            <p class="hero__subtitle reveal" data-reveal data-reveal-delay="120">
+              Software Developer @AHDUS • Software Engineer • Tech Enthusiast • Server-Side Logic • Databases • REST APIs
+            </p>
+            <div class="hero__actions reveal" data-reveal data-reveal-delay="200">
+              <a class="btn btn--primary magnetic" href="#contact">
+                Start a project
+                <svg class="btn__icon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path
+                    fill="currentColor"
+                    d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8-8-8z"
+                  />
+                </svg>
+              </a>
+              <a class="btn btn--ghost magnetic" href="#tech-stack">Explore tech stack</a>
+            </div>
+
+            <dl class="hero__meta reveal" data-reveal data-reveal-delay="280">
+              <div>
+                <dt>Email</dt>
+                <dd>
+                  <a
+                    href="mailto:rajazeeshanhaider2@gmail.com?subject=Portfolio%20inquiry"
+                    title="Open default email app"
+                    >rajazeeshanhaider2@gmail.com</a
+                  >
+                </dd>
+              </div>
+              <div>
+                <dt>Phone</dt>
+                <dd><a href="tel:+923175061778">(+92) 317 506 1778</a></dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="hero__visual hero__visual--map parallax-wrap" aria-hidden="true">
+            <div class="hero-circuit hero-circuit--holo parallax" data-depth="0.03">
+              <span class="hero-circuit__ambient-glow"></span>
+              <span class="hero-circuit__beam hero-circuit__beam--1"></span>
+              <span class="hero-circuit__beam hero-circuit__beam--2"></span>
+              <span class="hero-circuit__beam hero-circuit__beam--3"></span>
+              <span class="hero-circuit__beam-core"></span>
+              <span class="hero-circuit__flare"></span>
+
+              <div class="hero-holo">
+                <span class="hero-holo__shadow"></span>
+                <span class="hero-holo__base-glow"></span>
+                <span class="hero-holo__disc hero-holo__disc--outer"></span>
+                <span class="hero-holo__disc hero-holo__disc--middle"></span>
+                <span class="hero-holo__disc hero-holo__disc--inner"></span>
+                <span class="hero-holo__arc hero-holo__arc--a"></span>
+                <span class="hero-holo__arc hero-holo__arc--b"></span>
+                <span class="hero-holo__arc hero-holo__arc--c"></span>
+                <span class="hero-holo__track hero-holo__track--a"></span>
+                <span class="hero-holo__track hero-holo__track--b"></span>
+                <span class="hero-holo__track hero-holo__track--c"></span>
+                <span class="hero-holo__center"></span>
+                <span class="hero-holo__pulse"></span>
+                <span class="hero-holo__pulse hero-holo__pulse--2"></span>
+                <span class="hero-holo__node hero-holo__node--1"></span>
+                <span class="hero-holo__node hero-holo__node--2"></span>
+                <span class="hero-holo__node hero-holo__node--3"></span>
+                <span class="hero-holo__node hero-holo__node--4"></span>
+                <span class="hero-holo__scan"></span>
+          </div>
+
+              <span class="hero-circuit__particle hero-circuit__particle--1"></span>
+              <span class="hero-circuit__particle hero-circuit__particle--2"></span>
+              <span class="hero-circuit__particle hero-circuit__particle--3"></span>
+              <span class="hero-circuit__particle hero-circuit__particle--4"></span>
+            </div>
+          </div>
+
+          <ul class="hero__metrics" aria-label="Career highlights">
+            <li class="hero__metric glass interactive-card">
+              <span class="hero__metric-value"><span class="hero-stat__num" data-count="3.70">0</span></span>
+              <span class="hero__metric-suffix">/4</span>
+              <span class="hero__metric-label">CGPA · NUML</span>
+            </li>
+            <li class="hero__metric glass interactive-card">
+              <span class="hero__metric-value"><span class="hero-stat__num" data-count="2">0</span>+</span>
+              <span class="hero__metric-label">Flagship Builds · CRM &amp; IoT</span>
+            </li>
+            <li class="hero__metric glass interactive-card">
+              <span class="hero__metric-value"><span class="hero-stat__num" data-count="10">0</span>+</span>
+              <span class="hero__metric-label">Core Contributor</span>
+            </li>
+            <li class="hero__metric glass interactive-card">
+              <span class="hero__metric-value"><span class="hero-stat__num" data-count="500">0</span>+</span>
+              <span class="hero__metric-label">Commits &amp; Contributions</span>
+            </li>
+            <li class="hero__metric glass interactive-card">
+              <span class="hero__metric-value"><span class="hero-stat__num" data-count="3">0</span></span>
+              <span class="hero__metric-label">Git Recognition</span>
+            </li>
+          </ul>
+          </div>
+        </div>
+      </section>
+
+      <div class="section-wave" aria-hidden="true">
+        <svg viewBox="0 0 1440 48" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path
+            fill="currentColor"
+            d="M0,40 Q360,16 720,36 T1440,28 L1440,48 L0,48 Z"
+          />
+        </svg>
+      </div>
+
+      <section class="section section--alt about" id="about" data-cursor-zone="about" aria-labelledby="about-heading">
+        <div class="container">
+          <header class="section__header about__header reveal" data-reveal>
+            <p class="section__eyebrow">About</p>
+            <h2 id="about-heading" class="section__title gradient-text gradient-text--shift glitch-hover">Profile</h2>
+          </header>
+          <div class="about__grid">
+            <div class="glass card about__summary reveal interactive-card tilt-card" data-reveal>
+              <p>
+                I am a Software Engineering graduate with a strong passion for building efficient, scalable, and impactful digital solutions.
+                Currently working as a Software Developer at AHDUS, I am sharpening my expertise in backend technologies, server-side logic, APIs, and database management.
+
+                My core interest lies in backend development, where I enjoy solving real-world problems through clean architecture, optimized queries, and reliable logic.
+                I am committed to continuous learning and consistently explore new tools, frameworks, and best practices to enhance my technical skill set.
+
+                As I grow in the tech industry, I aim to contribute to meaningful projects, collaborate with innovative teams, and deliver solutions that create real value.
+                I am always open to learning opportunities, professional connections, and challenges that help me advance as a developer.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="section tech-stack-section"
+        id="tech-stack"
+        data-cursor-zone="tech-stack"
+        aria-labelledby="tech-stack-heading"
+      >
+        <div class="container">
+          <header class="section__header reveal" data-reveal>
+            <p class="section__eyebrow">Stack</p>
+            <h2 id="tech-stack-heading" class="section__title gradient-text gradient-text--shift glitch-hover">
+              Technical Stack
+            </h2>
+            <p class="section__lead reveal" data-reveal data-reveal-delay="80">
+              Turning complex problems into elegant software. Focused on performance, security, and building products
+              that leave a lasting impact
+            </p>
+          </header>
+
+          <div class="tech-stack-viz" aria-label="Interactive tech stack orbit">
+            <div class="tech-stack-viz__bg-grid" aria-hidden="true"></div>
+            <div class="tech-stack-viz__floaters" aria-hidden="true">
+              <span></span><span></span><span></span><span></span>
+            </div>
+
+            <div class="tech-stack-viz__stage">
+              <div class="tech-stack-viz__rotate">
+              <div class="tech-stack-viz__fit">
+                <svg class="tech-stack-viz__svg" viewBox="0 0 400 400" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="techLineGradA" x1="0%" y1="0%" x2="100%" y2="0%">
+                      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.15" />
+                      <stop offset="50%" stop-color="#00D4FF" stop-opacity="0.85" />
+                      <stop offset="100%" stop-color="#00D4FF" stop-opacity="0.15" />
+                    </linearGradient>
+                  </defs>
+                  <circle class="tech-stack-viz__orbit-ring" cx="200" cy="200" r="190" />
+                  <circle class="tech-stack-viz__orbit-ring" cx="200" cy="200" r="140" />
+                  <circle class="tech-stack-viz__orbit-ring" cx="200" cy="200" r="90" />
+                  <line class="tech-stack-viz__spoke" x1="200" y1="200" x2="200.00" y2="10.00" />
+                  <line class="tech-stack-viz__spoke" x1="200" y1="200" x2="295.00" y2="35.46" />
+                  <line class="tech-stack-viz__spoke" x1="200" y1="200" x2="364.54" y2="105.00" />
+                  <line class="tech-stack-viz__spoke" x1="200" y1="200" x2="390.00" y2="200.00" />
+                  <line class="tech-stack-viz__spoke" x1="200" y1="200" x2="364.54" y2="295.00" />
+                  <line class="tech-stack-viz__spoke" x1="200" y1="200" x2="295.00" y2="364.54" />
+                  <line class="tech-stack-viz__spoke" x1="200" y1="200" x2="200.00" y2="390.00" />
+                  <line class="tech-stack-viz__spoke" x1="200" y1="200" x2="105.00" y2="364.54" />
+                  <line class="tech-stack-viz__spoke" x1="200" y1="200" x2="35.46" y2="295.00" />
+                  <line class="tech-stack-viz__spoke" x1="200" y1="200" x2="10.00" y2="200.00" />
+                  <line class="tech-stack-viz__spoke" x1="200" y1="200" x2="35.46" y2="105.00" />
+                  <line class="tech-stack-viz__spoke" x1="200" y1="200" x2="105.00" y2="35.46" />
+                </svg>
+
+                <div class="tech-stack-viz__orbit-spin">
+                <svg class="tech-stack-viz__svg tech-stack-viz__svg--orbit-links" viewBox="0 0 400 400" aria-hidden="true">
+                  <line class="tech-stack-viz__line" data-tech="nodejs" x1="200" y1="200" x2="200.00" y2="110.00" />
+                  <line class="tech-stack-viz__line" data-tech="react" x1="200" y1="200" x2="277.94" y2="155.00" />
+                  <line class="tech-stack-viz__line" data-tech="typescript" x1="200" y1="200" x2="277.94" y2="245.00" />
+                  <line class="tech-stack-viz__line" data-tech="nestjs" x1="200" y1="200" x2="200.00" y2="290.00" />
+                  <line class="tech-stack-viz__line" data-tech="postgresql" x1="200" y1="200" x2="122.06" y2="245.00" />
+                  <line class="tech-stack-viz__line" data-tech="docker" x1="200" y1="200" x2="122.06" y2="155.00" />
+                  <line class="tech-stack-viz__line" data-tech="nextjs" x1="200" y1="200" x2="253.58" y2="70.66" />
+                  <line class="tech-stack-viz__line" data-tech="express" x1="200" y1="200" x2="329.34" y2="146.42" />
+                  <line class="tech-stack-viz__line" data-tech="mongodb" x1="200" y1="200" x2="329.34" y2="253.58" />
+                  <line class="tech-stack-viz__line" data-tech="redis" x1="200" y1="200" x2="253.58" y2="329.34" />
+                  <line class="tech-stack-viz__line" data-tech="tailwindcss" x1="200" y1="200" x2="146.42" y2="329.34" />
+                  <line class="tech-stack-viz__line" data-tech="vite" x1="200" y1="200" x2="70.66" y2="253.58" />
+                  <line class="tech-stack-viz__line" data-tech="python" x1="200" y1="200" x2="70.66" y2="146.42" />
+                  <line class="tech-stack-viz__line" data-tech="php" x1="200" y1="200" x2="146.42" y2="70.66" />
+                  <line class="tech-stack-viz__line" data-tech="github" x1="200" y1="200" x2="200.00" y2="10.00" />
+                  <line class="tech-stack-viz__line" data-tech="restapi" x1="200" y1="200" x2="295.00" y2="35.46" />
+                  <line class="tech-stack-viz__line" data-tech="graphql" x1="200" y1="200" x2="364.54" y2="105.00" />
+                  <line class="tech-stack-viz__line" data-tech="firebase" x1="200" y1="200" x2="390.00" y2="200.00" />
+                  <line class="tech-stack-viz__line" data-tech="aws" x1="200" y1="200" x2="364.54" y2="295.00" />
+                  <line class="tech-stack-viz__line" data-tech="mysql" x1="200" y1="200" x2="295.00" y2="364.54" />
+                  <line class="tech-stack-viz__line" data-tech="htmlcss" x1="200" y1="200" x2="200.00" y2="390.00" />
+                  <line class="tech-stack-viz__line" data-tech="javascriptlang" x1="200" y1="200" x2="105.00" y2="364.54" />
+                  <line class="tech-stack-viz__line" data-tech="webdesign" x1="200" y1="200" x2="35.46" y2="295.00" />
+                  <line class="tech-stack-viz__line" data-tech="mobiledev" x1="200" y1="200" x2="10.00" y2="200.00" />
+                  <line class="tech-stack-viz__line" data-tech="backendstack" x1="200" y1="200" x2="35.46" y2="105.00" />
+                  <line class="tech-stack-viz__line" data-tech="fullstack" x1="200" y1="200" x2="105.00" y2="35.46" />
+                  <circle class="tech-stack-viz__line-end" cx="200.00" cy="110.00" r="2.8" />
+                  <circle class="tech-stack-viz__line-end" cx="277.94" cy="155.00" r="2.8" />
+                  <circle class="tech-stack-viz__line-end" cx="277.94" cy="245.00" r="2.8" />
+                  <circle class="tech-stack-viz__line-end" cx="200.00" cy="290.00" r="2.8" />
+                  <circle class="tech-stack-viz__line-end" cx="122.06" cy="245.00" r="2.8" />
+                  <circle class="tech-stack-viz__line-end" cx="122.06" cy="155.00" r="2.8" />
+                  <circle class="tech-stack-viz__line-end" cx="253.58" cy="70.66" r="2.8" />
+                  <circle class="tech-stack-viz__line-end" cx="329.34" cy="146.42" r="2.8" />
+                  <circle class="tech-stack-viz__line-end" cx="329.34" cy="253.58" r="2.8" />
+                  <circle class="tech-stack-viz__line-end" cx="253.58" cy="329.34" r="2.8" />
+                  <circle class="tech-stack-viz__line-end" cx="146.42" cy="329.34" r="2.8" />
+                  <circle class="tech-stack-viz__line-end" cx="70.66" cy="253.58" r="2.8" />
+                  <circle class="tech-stack-viz__line-end" cx="70.66" cy="146.42" r="2.8" />
+                  <circle class="tech-stack-viz__line-end" cx="146.42" cy="70.66" r="2.8" />
+                  <circle class="tech-stack-viz__line-end" cx="200.00" cy="10.00" r="2.8" />
+                  <circle class="tech-stack-viz__line-end" cx="295.00" cy="35.46" r="2.8" />
+                  <circle class="tech-stack-viz__line-end" cx="364.54" cy="105.00" r="2.8" />
+                  <circle class="tech-stack-viz__line-end" cx="390.00" cy="200.00" r="2.8" />
+                  <circle class="tech-stack-viz__line-end" cx="364.54" cy="295.00" r="2.8" />
+                  <circle class="tech-stack-viz__line-end" cx="295.00" cy="364.54" r="2.8" />
+                  <circle class="tech-stack-viz__line-end" cx="200.00" cy="390.00" r="2.8" />
+                  <circle class="tech-stack-viz__line-end" cx="105.00" cy="364.54" r="2.8" />
+                  <circle class="tech-stack-viz__line-end" cx="35.46" cy="295.00" r="2.8" />
+                  <circle class="tech-stack-viz__line-end" cx="10.00" cy="200.00" r="2.8" />
+                  <circle class="tech-stack-viz__line-end" cx="35.46" cy="105.00" r="2.8" />
+                  <circle class="tech-stack-viz__line-end" cx="105.00" cy="35.46" r="2.8" />
+                </svg>
+                <ul class="tech-stack-viz__badges">
+                  <li class="tech-stack-viz__node--r1" style="--a: 0deg; --z: 0px">
+                    <button
+                      type="button"
+                      class="tech-stack-badge"
+                      style="--i: 0"
+                      data-tech="nodejs"
+                      data-tech-name="Node.js"
+                      data-tech-level="Advanced — primary runtime"
+                      data-tech-detail="Daily driver for APIs, queues, streaming, and tooling. Shipping production workloads with NestJS and Express on Node."
+                      aria-label="Node.js — open skill details"
+                    >
+                      <span class="tech-stack-badge__upright">
+                        <span class="tech-stack-badge__scale">
+                          <span class="tech-stack-badge__face">
+                            <img
+                              class="tech-stack-badge__icon"
+                              src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg"
+                              alt=""
+                              width="48"
+                              height="48"
+                              loading="lazy"
+                              decoding="async"
+                            />
+                            <span class="tech-stack-badge__tip"
+                              ><strong>Proficiency</strong> Advanced — primary runtime</span
+                            >
+                          </span>
+                        </span>
+                        <span class="tech-stack-badge__label">Node.js</span>
+                      </span>
+                    </button>
+                  </li>
+                  <li class="tech-stack-viz__node--r1" style="--a: 60deg; --z: 0px">
+                    <button
+                      type="button"
+                      class="tech-stack-badge"
+                      style="--i: 1"
+                      data-tech="react"
+                      data-tech-name="React"
+                      data-tech-level="Strong — component UI"
+                      data-tech-detail="Hooks, composition, and client state for dashboards and marketing surfaces alongside Next.js."
+                      aria-label="React — open skill details"
+                    >
+                      <span class="tech-stack-badge__upright">
+                        <span class="tech-stack-badge__scale">
+                          <span class="tech-stack-badge__face">
+                            <img
+                              class="tech-stack-badge__icon"
+                              src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"
+                              alt=""
+                              width="48"
+                              height="48"
+                              loading="lazy"
+                              decoding="async"
+                            />
+                            <span class="tech-stack-badge__tip"
+                              ><strong>Proficiency</strong> Strong — component UI</span
+                            >
+                          </span>
+                        </span>
+                        <span class="tech-stack-badge__label">React</span>
+                      </span>
+                    </button>
+                  </li>
+                  <li class="tech-stack-viz__node--r1" style="--a: 120deg; --z: 0px">
+                    <button
+                      type="button"
+                      class="tech-stack-badge"
+                      style="--i: 2"
+                      data-tech="typescript"
+                      data-tech-name="TypeScript"
+                      data-tech-level="Advanced — typed services"
+                      data-tech-detail="Strong typing across backends and React/Next frontends; interfaces, generics, and safer refactors at scale."
+                      aria-label="TypeScript — open skill details"
+                    >
+                      <span class="tech-stack-badge__upright">
+                        <span class="tech-stack-badge__scale">
+                          <span class="tech-stack-badge__face">
+                            <img
+                              class="tech-stack-badge__icon"
+                              src="https://cdn.simpleicons.org/typescript/3178C6"
+                              alt="TypeScript logo"
+                              width="48"
+                              height="48"
+                              loading="lazy"
+                              decoding="async"
+                            />
+                            <span class="tech-stack-badge__tip"
+                              ><strong>Proficiency</strong> Advanced — typed services</span
+                            >
+                          </span>
+                        </span>
+                        <span class="tech-stack-badge__label">TypeScript</span>
+                      </span>
+                    </button>
+                  </li>
+                  <li class="tech-stack-viz__node--r1" style="--a: 180deg; --z: 0px">
+                    <button
+                      type="button"
+                      class="tech-stack-badge"
+                      style="--i: 3"
+                      data-tech="nestjs"
+                      data-tech-name="NestJS"
+                      data-tech-level="Advanced — modular APIs"
+                      data-tech-detail="Structured modules, guards, interceptors, and scalable Nest architecture for CRM-grade backends."
+                      aria-label="NestJS — open skill details"
+                    >
+                      <span class="tech-stack-badge__upright">
+                        <span class="tech-stack-badge__scale">
+                          <span class="tech-stack-badge__face">
+                            <img
+                              class="tech-stack-badge__icon"
+                              src="https://cdn.simpleicons.org/nestjs/E0234E"
+                              alt=""
+                              width="48"
+                              height="48"
+                              loading="lazy"
+                              decoding="async"
+                            />
+                            <span class="tech-stack-badge__tip"
+                              ><strong>Proficiency</strong> Advanced — modular APIs</span
+                            >
+                          </span>
+                        </span>
+                        <span class="tech-stack-badge__label">NestJS</span>
+                      </span>
+                    </button>
+                  </li>
+                  <li class="tech-stack-viz__node--r1" style="--a: 240deg; --z: 0px">
+                    <button
+                      type="button"
+                      class="tech-stack-badge"
+                      style="--i: 4"
+                      data-tech="postgresql"
+                      data-tech-name="PostgreSQL"
+                      data-tech-level="Advanced — relational core"
+                      data-tech-detail="Schemas, migrations, indexing, and complex queries with TypeORM — tuned for reliability."
+                      aria-label="PostgreSQL — open skill details"
+                    >
+                      <span class="tech-stack-badge__upright">
+                        <span class="tech-stack-badge__scale">
+                          <span class="tech-stack-badge__face">
+                            <img
+                              class="tech-stack-badge__icon"
+                              src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg"
+                              alt=""
+                              width="48"
+                              height="48"
+                              loading="lazy"
+                              decoding="async"
+                            />
+                            <span class="tech-stack-badge__tip"
+                              ><strong>Proficiency</strong> Advanced — relational core</span
+                            >
+                          </span>
+                        </span>
+                        <span class="tech-stack-badge__label">PostgreSQL</span>
+                      </span>
+                    </button>
+                  </li>
+                  <li class="tech-stack-viz__node--r1" style="--a: 300deg; --z: 0px">
+                    <button
+                      type="button"
+                      class="tech-stack-badge"
+                      style="--i: 5"
+                      data-tech="docker"
+                      data-tech-name="Docker"
+                      data-tech-level="Strong — containerized deploys"
+                      data-tech-detail="Dockerized services and repeatable environments for staging and production handoffs."
+                      aria-label="Docker — open skill details"
+                    >
+                      <span class="tech-stack-badge__upright">
+                        <span class="tech-stack-badge__scale">
+                          <span class="tech-stack-badge__face">
+                            <img
+                              class="tech-stack-badge__icon"
+                              src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg"
+                              alt=""
+                              width="48"
+                              height="48"
+                              loading="lazy"
+                              decoding="async"
+                            />
+                            <span class="tech-stack-badge__tip"
+                              ><strong>Proficiency</strong> Strong — containerized deploys</span
+                            >
+                          </span>
+                        </span>
+                        <span class="tech-stack-badge__label">Docker</span>
+                      </span>
+                    </button>
+                  </li>
+                  <li class="tech-stack-viz__node--r2" style="--a: 22.5deg; --z: 0px">
+                    <button
+                      type="button"
+                      class="tech-stack-badge"
+                      style="--i: 6"
+                      data-tech="nextjs"
+                      data-tech-name="Next.js"
+                      data-tech-level="Strong — SSR &amp; routing"
+                      data-tech-detail="App Router patterns, API routes, and deployment-minded React apps where SEO and speed matter."
+                      aria-label="Next.js — open skill details"
+                    >
+                      <span class="tech-stack-badge__upright">
+                        <span class="tech-stack-badge__scale">
+                          <span class="tech-stack-badge__face">
+                            <img
+                              class="tech-stack-badge__icon"
+                              src="https://cdn.jsdelivr.net/npm/simple-icons@14/icons/nextdotjs.svg"
+                              alt=""
+                              width="48"
+                              height="48"
+                              loading="lazy"
+                              decoding="async"
+                            />
+                            <span class="tech-stack-badge__tip"
+                              ><strong>Proficiency</strong> Strong — SSR &amp; routing</span
+                            >
+                          </span>
+                        </span>
+                        <span class="tech-stack-badge__label">Next.js</span>
+                      </span>
+                    </button>
+                  </li>
+                  <li class="tech-stack-viz__node--r2" style="--a: 67.5deg; --z: 0px">
+                    <button
+                      type="button"
+                      class="tech-stack-badge"
+                      style="--i: 7"
+                      data-tech="express"
+                      data-tech-name="Express.js"
+                      data-tech-level="Advanced — lean HTTP layer"
+                      data-tech-detail="Routing, middleware, and lightweight services when you want maximum control with minimal ceremony."
+                      aria-label="Express.js — open skill details"
+                    >
+                      <span class="tech-stack-badge__upright">
+                        <span class="tech-stack-badge__scale">
+                          <span class="tech-stack-badge__face">
+                            <img
+                              class="tech-stack-badge__icon"
+                              src="https://cdn.simpleicons.org/express/68A063"
+                              alt=""
+                              width="48"
+                              height="48"
+                              loading="lazy"
+                              decoding="async"
+                            />
+                            <span class="tech-stack-badge__tip"
+                              ><strong>Proficiency</strong> Advanced — lean HTTP layer</span
+                            >
+                          </span>
+                        </span>
+                        <span class="tech-stack-badge__label">Express.js</span>
+                      </span>
+                    </button>
+                  </li>
+                  <li class="tech-stack-viz__node--r2" style="--a: 112.5deg; --z: 0px">
+                    <button
+                      type="button"
+                      class="tech-stack-badge"
+                      style="--i: 8"
+                      data-tech="mongodb"
+                      data-tech-name="MongoDB"
+                      data-tech-level="Strong — document store"
+                      data-tech-detail="Flexible document modeling and aggregation where unstructured or evolving shapes fit the product."
+                      aria-label="MongoDB — open skill details"
+                    >
+                      <span class="tech-stack-badge__upright">
+                        <span class="tech-stack-badge__scale">
+                          <span class="tech-stack-badge__face">
+                            <img
+                              class="tech-stack-badge__icon"
+                              src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg"
+                              alt=""
+                              width="48"
+                              height="48"
+                              loading="lazy"
+                              decoding="async"
+                            />
+                            <span class="tech-stack-badge__tip"
+                              ><strong>Proficiency</strong> Strong — document store</span
+                            >
+                          </span>
+                        </span>
+                        <span class="tech-stack-badge__label">MongoDB</span>
+                      </span>
+                    </button>
+                  </li>
+                  <li class="tech-stack-viz__node--r2" style="--a: 157.5deg; --z: 0px">
+                    <button
+                      type="button"
+                      class="tech-stack-badge"
+                      style="--i: 9"
+                      data-tech="redis"
+                      data-tech-name="Redis"
+                      data-tech-level="Strong — caching &amp; queues"
+                      data-tech-detail="Caching hot paths, sessions, and pub/sub patterns for responsive APIs under load."
+                      aria-label="Redis — open skill details"
+                    >
+                      <span class="tech-stack-badge__upright">
+                        <span class="tech-stack-badge__scale">
+                          <span class="tech-stack-badge__face">
+                            <img
+                              class="tech-stack-badge__icon"
+                              src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg"
+                              alt=""
+                              width="48"
+                              height="48"
+                              loading="lazy"
+                              decoding="async"
+                            />
+                            <span class="tech-stack-badge__tip"
+                              ><strong>Proficiency</strong> Strong — caching &amp; queues</span
+                            >
+                          </span>
+                        </span>
+                        <span class="tech-stack-badge__label">Redis</span>
+                      </span>
+                    </button>
+                  </li>
+                  <li class="tech-stack-viz__node--r2" style="--a: 202.5deg; --z: 0px">
+                    <button
+                      type="button"
+                      class="tech-stack-badge"
+                      style="--i: 10"
+                      data-tech="tailwindcss"
+                      data-tech-name="Tailwind CSS"
+                      data-tech-level="Strong — utility-first UI"
+                      data-tech-detail="Rapid layout and consistent design tokens without leaving the markup."
+                      aria-label="Tailwind CSS — open skill details"
+                    >
+                      <span class="tech-stack-badge__upright">
+                        <span class="tech-stack-badge__scale">
+                          <span class="tech-stack-badge__face">
+                            <img
+                              class="tech-stack-badge__icon"
+                              src="https://cdn.simpleicons.org/tailwindcss/06B6D4"
+                              alt=""
+                              width="48"
+                              height="48"
+                              loading="lazy"
+                              decoding="async"
+                            />
+                            <span class="tech-stack-badge__tip"
+                              ><strong>Proficiency</strong> Strong — utility-first UI</span
+                            >
+                          </span>
+                        </span>
+                        <span class="tech-stack-badge__label">Tailwind CSS</span>
+                      </span>
+                    </button>
+                  </li>
+                  <li class="tech-stack-viz__node--r2" style="--a: 247.5deg; --z: 0px">
+                    <button
+                      type="button"
+                      class="tech-stack-badge"
+                      style="--i: 11"
+                      data-tech="vite"
+                      data-tech-name="Vite"
+                      data-tech-level="Strong — fast DX"
+                      data-tech-detail="Fast dev server and optimized builds for React/TS SPAs and tooling workflows."
+                      aria-label="Vite — open skill details"
+                    >
+                      <span class="tech-stack-badge__upright">
+                        <span class="tech-stack-badge__scale">
+                          <span class="tech-stack-badge__face">
+                            <img
+                              class="tech-stack-badge__icon"
+                              src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vite/vite-original.svg"
+                              alt=""
+                              width="48"
+                              height="48"
+                              loading="lazy"
+                              decoding="async"
+                            />
+                            <span class="tech-stack-badge__tip"
+                              ><strong>Proficiency</strong> Strong — fast DX</span
+                            >
+                          </span>
+                        </span>
+                        <span class="tech-stack-badge__label">Vite</span>
+                      </span>
+                    </button>
+                  </li>
+                  <li class="tech-stack-viz__node--r2" style="--a: 292.5deg; --z: 0px">
+                    <button
+                      type="button"
+                      class="tech-stack-badge"
+                      style="--i: 12"
+                      data-tech="python"
+                      data-tech-name="Python"
+                      data-tech-level="Strong — scripting &amp; tools"
+                      data-tech-detail="Automation, scripts, data utilities, and supporting tooling beyond the primary Node stack."
+                      aria-label="Python — open skill details"
+                    >
+                      <span class="tech-stack-badge__upright">
+                        <span class="tech-stack-badge__scale">
+                          <span class="tech-stack-badge__face">
+                            <img
+                              class="tech-stack-badge__icon"
+                              src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+                              alt=""
+                              width="48"
+                              height="48"
+                              loading="lazy"
+                              decoding="async"
+                            />
+                            <span class="tech-stack-badge__tip"
+                              ><strong>Proficiency</strong> Strong — scripting &amp; tools</span
+                            >
+                          </span>
+                        </span>
+                        <span class="tech-stack-badge__label">Python</span>
+                      </span>
+                    </button>
+                  </li>
+                  <li class="tech-stack-viz__node--r2" style="--a: 337.5deg; --z: 0px">
+                    <button
+                      type="button"
+                      class="tech-stack-badge"
+                      style="--i: 13"
+                      data-tech="php"
+                      data-tech-name="PHP"
+                      data-tech-level="Proficient — legacy &amp; CMS"
+                      data-tech-detail="Maintaining and extending PHP stacks when integrations or hosting realities call for it."
+                      aria-label="PHP — open skill details"
+                    >
+                      <span class="tech-stack-badge__upright">
+                        <span class="tech-stack-badge__scale">
+                          <span class="tech-stack-badge__face">
+                            <img
+                              class="tech-stack-badge__icon"
+                              src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg"
+                              alt=""
+                              width="48"
+                              height="48"
+                              loading="lazy"
+                              decoding="async"
+                            />
+                            <span class="tech-stack-badge__tip"
+                              ><strong>Proficiency</strong> Proficient — legacy &amp; CMS</span
+                            >
+                          </span>
+                        </span>
+                        <span class="tech-stack-badge__label">PHP</span>
+                      </span>
+                    </button>
+                  </li>
+                  <li class="tech-stack-viz__node--r3" style="--a: 0deg; --z: 0px">
+                    <button
+                      type="button"
+                      class="tech-stack-badge"
+                      style="--i: 14"
+                      data-tech="github"
+                      data-tech-name="Git / GitHub"
+                      data-tech-level="Advanced — collaboration"
+                      data-tech-detail="Branching, reviews, CI hooks, and disciplined Git history with teams."
+                      aria-label="Git / GitHub — open skill details"
+                    >
+                      <span class="tech-stack-badge__upright">
+                        <span class="tech-stack-badge__scale">
+                          <span class="tech-stack-badge__face">
+                            <img
+                              class="tech-stack-badge__icon"
+                              src="https://cdn.simpleicons.org/github/FFFFFF"
+                              alt=""
+                              width="48"
+                              height="48"
+                              loading="lazy"
+                              decoding="async"
+                            />
+                            <span class="tech-stack-badge__tip"
+                              ><strong>Proficiency</strong> Advanced — collaboration</span
+                            >
+                          </span>
+                        </span>
+                        <span class="tech-stack-badge__label">Git / GitHub</span>
+                      </span>
+                    </button>
+                  </li>
+                  <li class="tech-stack-viz__node--r3" style="--a: 30deg; --z: 0px">
+                    <button
+                      type="button"
+                      class="tech-stack-badge"
+                      style="--i: 15"
+                      data-tech="restapi"
+                      data-tech-name="REST API"
+                      data-tech-level="Advanced — HTTP design"
+                      data-tech-detail="Resource modeling, status codes, versioning, pagination, and pragmatic REST conventions clients can trust."
+                      aria-label="REST API — open skill details"
+                    >
+                      <span class="tech-stack-badge__upright">
+                        <span class="tech-stack-badge__scale">
+                          <span class="tech-stack-badge__face">
+                            <img
+                              class="tech-stack-badge__icon"
+                              src="https://cdn.simpleicons.org/swagger/85EA2D"
+                              alt=""
+                              width="48"
+                              height="48"
+                              loading="lazy"
+                              decoding="async"
+                            />
+                            <span class="tech-stack-badge__tip"
+                              ><strong>Proficiency</strong> Advanced — HTTP design</span
+                            >
+                          </span>
+                        </span>
+                        <span class="tech-stack-badge__label">REST API</span>
+                      </span>
+                    </button>
+                  </li>
+                  <li class="tech-stack-viz__node--r3" style="--a: 60deg; --z: 0px">
+                    <button
+                      type="button"
+                      class="tech-stack-badge"
+                      style="--i: 16"
+                      data-tech="graphql"
+                      data-tech-name="GraphQL"
+                      data-tech-level="Proficient — selective queries"
+                      data-tech-detail="Schema-aware APIs when clients need flexible queries and strongly typed contracts."
+                      aria-label="GraphQL — open skill details"
+                    >
+                      <span class="tech-stack-badge__upright">
+                        <span class="tech-stack-badge__scale">
+                          <span class="tech-stack-badge__face">
+                            <img
+                              class="tech-stack-badge__icon"
+                              src="https://cdn.simpleicons.org/graphql/E10098"
+                              alt=""
+                              width="48"
+                              height="48"
+                              loading="lazy"
+                              decoding="async"
+                            />
+                            <span class="tech-stack-badge__tip"
+                              ><strong>Proficiency</strong> Proficient — selective queries</span
+                            >
+                          </span>
+                        </span>
+                        <span class="tech-stack-badge__label">GraphQL</span>
+                      </span>
+                    </button>
+                  </li>
+                  <li class="tech-stack-viz__node--r3" style="--a: 90deg; --z: 0px">
+                    <button
+                      type="button"
+                      class="tech-stack-badge"
+                      style="--i: 17"
+                      data-tech="firebase"
+                      data-tech-name="Firebase"
+                      data-tech-level="Proficient — BaaS"
+                      data-tech-detail="Auth, realtime DB, and rapid prototyping when a managed backend accelerates delivery."
+                      aria-label="Firebase — open skill details"
+                    >
+                      <span class="tech-stack-badge__upright">
+                        <span class="tech-stack-badge__scale">
+                          <span class="tech-stack-badge__face">
+                            <img
+                              class="tech-stack-badge__icon"
+                              src="https://cdn.simpleicons.org/firebase/FFCA28"
+                              alt=""
+                              width="48"
+                              height="48"
+                              loading="lazy"
+                              decoding="async"
+                            />
+                            <span class="tech-stack-badge__tip"
+                              ><strong>Proficiency</strong> Proficient — BaaS</span
+                            >
+                          </span>
+                        </span>
+                        <span class="tech-stack-badge__label">Firebase</span>
+                      </span>
+                    </button>
+                  </li>
+                  <li class="tech-stack-viz__node--r3" style="--a: 120deg; --z: 0px">
+                    <button
+                      type="button"
+                      class="tech-stack-badge"
+                      style="--i: 18"
+                      data-tech="aws"
+                      data-tech-name="AWS / Cloud"
+                      data-tech-level="Strong — cloud primitives"
+                      data-tech-detail="Deploying and operating services with core AWS building blocks and cloud-native habits."
+                      aria-label="AWS / Cloud — open skill details"
+                    >
+                      <span class="tech-stack-badge__upright">
+                        <span class="tech-stack-badge__scale">
+                          <span class="tech-stack-badge__face">
+                            <img
+                              class="tech-stack-badge__icon"
+                              src="https://cdn.jsdelivr.net/npm/simple-icons@14/icons/amazonwebservices.svg"
+                              alt=""
+                              width="48"
+                              height="48"
+                              loading="lazy"
+                              decoding="async"
+                            />
+                            <span class="tech-stack-badge__tip"
+                              ><strong>Proficiency</strong> Strong — cloud primitives</span
+                            >
+                          </span>
+                        </span>
+                        <span class="tech-stack-badge__label">AWS / Cloud</span>
+                      </span>
+                    </button>
+                  </li>
+                  <li class="tech-stack-viz__node--r3" style="--a: 150deg; --z: 0px">
+                    <button
+                      type="button"
+                      class="tech-stack-badge"
+                      style="--i: 19"
+                      data-tech="mysql"
+                      data-tech-name="MySQL"
+                      data-tech-level="Strong — relational SQL"
+                      data-tech-detail="Transactions, joins, and tuning for traditional LAMP-style and hosted relational workloads."
+                      aria-label="MySQL — open skill details"
+                    >
+                      <span class="tech-stack-badge__upright">
+                        <span class="tech-stack-badge__scale">
+                          <span class="tech-stack-badge__face">
+                            <img
+                              class="tech-stack-badge__icon"
+                              src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"
+                              alt=""
+                              width="48"
+                              height="48"
+                              loading="lazy"
+                              decoding="async"
+                            />
+                            <span class="tech-stack-badge__tip"
+                              ><strong>Proficiency</strong> Strong — relational SQL</span
+                            >
+                          </span>
+                        </span>
+                        <span class="tech-stack-badge__label">MySQL</span>
+                      </span>
+                    </button>
+                  </li>
+                  <li class="tech-stack-viz__node--r3" style="--a: 180deg; --z: 0px">
+                    <button
+                      type="button"
+                      class="tech-stack-badge"
+                      style="--i: 20"
+                      data-tech="htmlcss"
+                      data-tech-name="HTML / CSS"
+                      data-tech-level="Strong — foundations"
+                      data-tech-detail="Semantic markup, accessibility-aware structure, and responsive layout with modern CSS."
+                      aria-label="HTML / CSS — open skill details"
+                    >
+                      <span class="tech-stack-badge__upright">
+                        <span class="tech-stack-badge__scale">
+                          <span class="tech-stack-badge__face">
+                            <img
+                              class="tech-stack-badge__icon"
+                              src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
+                              alt=""
+                              width="48"
+                              height="48"
+                              loading="lazy"
+                              decoding="async"
+                            />
+                            <span class="tech-stack-badge__tip"
+                              ><strong>Proficiency</strong> Strong — foundations</span
+                            >
+                          </span>
+                        </span>
+                        <span class="tech-stack-badge__label">HTML / CSS</span>
+                      </span>
+                    </button>
+                  </li>
+                  <li class="tech-stack-viz__node--r3" style="--a: 210deg; --z: 0px">
+                    <button
+                      type="button"
+                      class="tech-stack-badge"
+                      style="--i: 21"
+                      data-tech="javascriptlang"
+                      data-tech-name="JavaScript"
+                      data-tech-level="Advanced — core language"
+                      data-tech-detail="Core JS for browsers and Node — modules, async patterns, and pragmatic UI scripting."
+                      aria-label="JavaScript — open skill details"
+                    >
+                      <span class="tech-stack-badge__upright">
+                        <span class="tech-stack-badge__scale">
+                          <span class="tech-stack-badge__face">
+                            <img
+                              class="tech-stack-badge__icon"
+                              src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+                              alt=""
+                              width="48"
+                              height="48"
+                              loading="lazy"
+                              decoding="async"
+                            />
+                            <span class="tech-stack-badge__tip"
+                              ><strong>Proficiency</strong> Advanced — core language</span
+                            >
+                          </span>
+                        </span>
+                        <span class="tech-stack-badge__label">JavaScript</span>
+                      </span>
+                    </button>
+                  </li>
+                  <li class="tech-stack-viz__node--r3" style="--a: 240deg; --z: 0px">
+                    <button
+                      type="button"
+                      class="tech-stack-badge"
+                      style="--i: 22"
+                      data-tech="webdesign"
+                      data-tech-name="Web Design"
+                      data-tech-level="Proficient — UI craft"
+                      data-tech-detail="Visual hierarchy, spacing, and component-driven design workflows for polished interfaces."
+                      aria-label="Web Design — open skill details"
+                    >
+                      <span class="tech-stack-badge__upright">
+                        <span class="tech-stack-badge__scale">
+                          <span class="tech-stack-badge__face">
+                            <img
+                              class="tech-stack-badge__icon"
+                              src="https://cdn.simpleicons.org/figma/F24E1E"
+                              alt=""
+                              width="48"
+                              height="48"
+                              loading="lazy"
+                              decoding="async"
+                            />
+                            <span class="tech-stack-badge__tip"
+                              ><strong>Proficiency</strong> Proficient — UI craft</span
+                            >
+                          </span>
+                        </span>
+                        <span class="tech-stack-badge__label">Web Design</span>
+                      </span>
+                    </button>
+                  </li>
+                  <li class="tech-stack-viz__node--r3" style="--a: 270deg; --z: 0px">
+                    <button
+                      type="button"
+                      class="tech-stack-badge"
+                      style="--i: 23"
+                      data-tech="mobiledev"
+                      data-tech-name="Mobile Dev"
+                      data-tech-level="Proficient — responsive &amp; mobile"
+                      data-tech-detail="Responsive, touch-first patterns and performant UIs across devices."
+                      aria-label="Mobile Dev — open skill details"
+                    >
+                      <span class="tech-stack-badge__upright">
+                        <span class="tech-stack-badge__scale">
+                          <span class="tech-stack-badge__face">
+                            <img
+                              class="tech-stack-badge__icon"
+                              src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg"
+                              alt=""
+                              width="48"
+                              height="48"
+                              loading="lazy"
+                              decoding="async"
+                            />
+                            <span class="tech-stack-badge__tip"
+                              ><strong>Proficiency</strong> Proficient — responsive &amp; mobile</span
+                            >
+                          </span>
+                        </span>
+                        <span class="tech-stack-badge__label">Mobile Dev</span>
+                      </span>
+                    </button>
+                  </li>
+                  <li class="tech-stack-viz__node--r3" style="--a: 300deg; --z: 0px">
+                    <button
+                      type="button"
+                      class="tech-stack-badge"
+                      style="--i: 24"
+                      data-tech="backendstack"
+                      data-tech-name="Backend"
+                      data-tech-level="Advanced — server-side"
+                      data-tech-detail="APIs, data modeling, auth, and deployment — owning the server side end to end."
+                      aria-label="Backend — open skill details"
+                    >
+                      <span class="tech-stack-badge__upright">
+                        <span class="tech-stack-badge__scale">
+                          <span class="tech-stack-badge__face">
+                            <img
+                              class="tech-stack-badge__icon"
+                              src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg"
+                              alt=""
+                              width="48"
+                              height="48"
+                              loading="lazy"
+                              decoding="async"
+                            />
+                            <span class="tech-stack-badge__tip"
+                              ><strong>Proficiency</strong> Advanced — server-side</span
+                            >
+                          </span>
+                        </span>
+                        <span class="tech-stack-badge__label">Backend</span>
+                      </span>
+                    </button>
+                  </li>
+                  <li class="tech-stack-viz__node--r3" style="--a: 330deg; --z: 0px">
+                    <button
+                      type="button"
+                      class="tech-stack-badge"
+                      style="--i: 25"
+                      data-tech="fullstack"
+                      data-tech-name="Full Stack"
+                      data-tech-level="Advanced — end-to-end delivery"
+                      data-tech-detail="Shipping cohesive features across UI, APIs, and persistence — one pipeline from idea to deploy."
+                      aria-label="Full Stack — open skill details"
+                    >
+                      <span class="tech-stack-badge__upright">
+                        <span class="tech-stack-badge__scale">
+                          <span class="tech-stack-badge__face">
+                            <img
+                              class="tech-stack-badge__icon"
+                              src="https://cdn.jsdelivr.net/npm/simple-icons@14/icons/webpack.svg"
+                              alt=""
+                              width="48"
+                              height="48"
+                              loading="lazy"
+                              decoding="async"
+                            />
+                            <span class="tech-stack-badge__tip"
+                              ><strong>Proficiency</strong> Advanced — end-to-end delivery</span
+                            >
+                          </span>
+                        </span>
+                        <span class="tech-stack-badge__label">Full Stack</span>
+                      </span>
+                    </button>
+                  </li>
+                </ul>
+                </div>
+
+                <div class="tech-stack-viz__hub">
+                  <div class="tech-stack-viz__hub-inner">
+                    <div class="tech-stack-viz__hub-ring" aria-hidden="true"></div>
+                    <div class="tech-stack-viz__hub-face">
+                      <img
+                        class="tech-stack-viz__hub-icon tech-stack-viz__hub-icon--img"
+                        src="assets/ts-hub.png"
+                        alt=""
+                        width="56"
+                        height="56"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section skills" id="skills" data-cursor-zone="skills" aria-labelledby="skills-heading">
+        <div class="container">
+          <header class="section__header reveal" data-reveal>
+            <p class="section__eyebrow">Skills</p>
+            <h2 id="skills-heading" class="section__title gradient-text gradient-text--shift glitch-hover">Technical skills</h2>
+          </header>
+          <div class="skills__layout">
+            <div class="skills__col skills__col--text">
+              <div class="glass card skills__block reveal interactive-card tilt-card" data-reveal>
+                <h3 class="skills__block-title">Technical</h3>
+                <ul class="tag-cloud" aria-label="Technical skills">
+                  <li><span class="tag magnetic">Full stack engineer</span></li>
+                  <li><span class="tag magnetic">NestJS</span></li>
+                  <li><span class="tag magnetic">Node.js</span></li>
+                  <li><span class="tag magnetic">TypeScript</span></li>
+                  <li><span class="tag magnetic">React</span></li>
+                  <li><span class="tag magnetic">Next.js</span></li>
+                  <li><span class="tag magnetic">Express.js</span></li>
+                  <li><span class="tag magnetic">REST API</span></li>
+                  <li><span class="tag magnetic">PostgreSQL</span></li>
+                  <li><span class="tag magnetic">TypeORM</span></li>
+                  <li><span class="tag magnetic">MongoDB</span></li>
+                  <li><span class="tag magnetic">Redis</span></li>
+                  <li><span class="tag magnetic">Docker</span></li>
+                  <li><span class="tag magnetic">Tailwind CSS</span></li>
+                  <li><span class="tag magnetic">Vite</span></li>
+                  <li><span class="tag magnetic">Git / GitHub</span></li>
+                  <li><span class="tag magnetic">Python</span></li>
+                  <li><span class="tag magnetic">PHP</span></li>
+                  <li><span class="tag magnetic">Firebase</span></li>
+                  <li><span class="tag magnetic">MySQL</span></li>
+                </ul>
+                <div class="skill-focus reveal" data-reveal data-reveal-delay="60">
+                  <h4 class="skill-focus__title">Core focus</h4>
+                  <svg class="skill-focus__defs" aria-hidden="true" focusable="false" width="0" height="0">
+                    <defs>
+                      <linearGradient id="skillFocusRingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#00f2ff" />
+                        <stop offset="100%" stop-color="#5eead4" />
+                      </linearGradient>
+                    </defs>
+                  </svg>
+                  <ul class="skill-focus__grid">
+                    <li class="skill-focus__item">
+                      <span class="skill-focus__index">01</span>
+                      <div class="skill-focus__panel">
+                      <div
+                        class="skill-focus__gauge"
+                        role="img"
+                        aria-label="Backend and APIs, emphasis 92 out of 100"
+                      >
+                        <svg class="skill-focus__ring" viewBox="0 0 44 44" aria-hidden="true">
+                          <circle class="skill-focus__track" cx="22" cy="22" r="17" pathLength="100" />
+                          <circle
+                            class="skill-focus__arc"
+                            cx="22"
+                            cy="22"
+                            r="17"
+                            pathLength="100"
+                            style="--p: 92"
+                            stroke="url(#skillFocusRingGrad)"
+                            transform="rotate(-90 22 22)"
+                          />
+                        </svg>
+                        <span class="skill-focus__pct">92<span class="skill-focus__pct-suffix">%</span></span>
+                      </div>
+                        <div class="skill-focus__info">
+                      <span class="skill-focus__name">Backend &amp; APIs</span>
+                          <span class="skill-focus__meta">Throughput / Integration lane</span>
+                          <span class="skill-focus__signal" aria-hidden="true"><span style="--level: 92%"></span></span>
+                        </div>
+                      </div>
+                    </li>
+                    <li class="skill-focus__item">
+                      <span class="skill-focus__index">02</span>
+                      <div class="skill-focus__panel">
+                      <div
+                        class="skill-focus__gauge"
+                        role="img"
+                        aria-label="Frontend React and Next, emphasis 86 out of 100"
+                      >
+                        <svg class="skill-focus__ring" viewBox="0 0 44 44" aria-hidden="true">
+                          <circle class="skill-focus__track" cx="22" cy="22" r="17" pathLength="100" />
+                          <circle
+                            class="skill-focus__arc"
+                            cx="22"
+                            cy="22"
+                            r="17"
+                            pathLength="100"
+                            style="--p: 86"
+                            stroke="url(#skillFocusRingGrad)"
+                            transform="rotate(-90 22 22)"
+                          />
+                        </svg>
+                        <span class="skill-focus__pct">86<span class="skill-focus__pct-suffix">%</span></span>
+                      </div>
+                        <div class="skill-focus__info">
+                      <span class="skill-focus__name">Frontend (React / Next)</span>
+                          <span class="skill-focus__meta">Interface / Motion channel</span>
+                          <span class="skill-focus__signal" aria-hidden="true"><span style="--level: 86%"></span></span>
+                        </div>
+                      </div>
+                    </li>
+                    <li class="skill-focus__item">
+                      <span class="skill-focus__index">03</span>
+                      <div class="skill-focus__panel">
+                      <div
+                        class="skill-focus__gauge"
+                        role="img"
+                        aria-label="Databases and ORM, emphasis 88 out of 100"
+                      >
+                        <svg class="skill-focus__ring" viewBox="0 0 44 44" aria-hidden="true">
+                          <circle class="skill-focus__track" cx="22" cy="22" r="17" pathLength="100" />
+                          <circle
+                            class="skill-focus__arc"
+                            cx="22"
+                            cy="22"
+                            r="17"
+                            pathLength="100"
+                            style="--p: 88"
+                            stroke="url(#skillFocusRingGrad)"
+                            transform="rotate(-90 22 22)"
+                          />
+                        </svg>
+                        <span class="skill-focus__pct">88<span class="skill-focus__pct-suffix">%</span></span>
+                      </div>
+                        <div class="skill-focus__info">
+                      <span class="skill-focus__name">Databases &amp; ORM</span>
+                          <span class="skill-focus__meta">Persistence / Query matrix</span>
+                          <span class="skill-focus__signal" aria-hidden="true"><span style="--level: 88%"></span></span>
+                        </div>
+                      </div>
+                    </li>
+                    <li class="skill-focus__item">
+                      <span class="skill-focus__index">04</span>
+                      <div class="skill-focus__panel">
+                      <div
+                        class="skill-focus__gauge"
+                        role="img"
+                        aria-label="DevOps and tooling, emphasis 82 out of 100"
+                      >
+                        <svg class="skill-focus__ring" viewBox="0 0 44 44" aria-hidden="true">
+                          <circle class="skill-focus__track" cx="22" cy="22" r="17" pathLength="100" />
+                          <circle
+                            class="skill-focus__arc"
+                            cx="22"
+                            cy="22"
+                            r="17"
+                            pathLength="100"
+                            style="--p: 82"
+                            stroke="url(#skillFocusRingGrad)"
+                            transform="rotate(-90 22 22)"
+                          />
+                        </svg>
+                        <span class="skill-focus__pct">82<span class="skill-focus__pct-suffix">%</span></span>
+                      </div>
+                        <div class="skill-focus__info">
+                      <span class="skill-focus__name">DevOps &amp; tooling</span>
+                          <span class="skill-focus__meta">Deploy / Automation stream</span>
+                          <span class="skill-focus__signal" aria-hidden="true"><span style="--level: 82%"></span></span>
+                        </div>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt experience" id="experience" data-cursor-zone="experience" aria-labelledby="exp-heading">
+        <div class="container">
+          <header class="section__header reveal" data-reveal>
+            <p class="section__eyebrow">Experience</p>
+            <h2 id="exp-heading" class="section__title gradient-text gradient-text--shift glitch-hover">Work experience</h2>
+          </header>
+          <ol class="timeline">
+            <li class="timeline__item reveal" data-reveal>
+              <article class="glass card timeline__card tilt-card interactive-card">
+                <header class="timeline__head">
+                  <h3 class="timeline__title">Software Engineer</h3>
+                  <p class="timeline__company">Ahdus Technology</p>
+                  <p class="timeline__meta">
+                    <time datetime="2026-01-01">Jan 2026</time> — Present · Rawalpindi, Pakistan
+                  </p>
+                  <p class="timeline__sector">Building German Tech Solutions</p>
+                </header>
+                <ul class="timeline__list">
+                  <li><strong>UI:</strong> Tailwind &amp; Vite — fast, responsive dashboards.</li>
+                  <li><strong>Backend:</strong> NestJS · Express · Redis · Docker.</li>
+                  <li><strong>Stack:</strong> Node · TypeScript · Next.js / React.</li>
+                  <li><strong>Data:</strong> PostgreSQL + TypeORM.</li>
+                </ul>
+              </article>
+            </li>
+            <li class="timeline__item reveal" data-reveal data-reveal-delay="100">
+              <article class="glass card timeline__card tilt-card interactive-card">
+                <header class="timeline__head">
+                  <h3 class="timeline__title">Web Developer</h3>
+                  <p class="timeline__company">Appium Logics Solutions</p>
+                  <p class="timeline__meta">
+                    <time datetime="2024-07-01">Jul 2024</time> —
+                    <time datetime="2024-09-30">Sep 2024</time> · Rawalpindi, Pakistan
+                  </p>
+                </header>
+                <ul class="timeline__list">
+                  <li>Full-stack dashboard &amp; tourism site — shipped end-to-end.</li>
+                  <li>Firebase + MySQL integrations for live data.</li>
+                  <li>Team delivery with modern JS tooling.</li>
+                </ul>
+              </article>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section projects" id="projects" data-cursor-zone="projects" aria-labelledby="projects-heading">
+        <div class="container">
+          <header class="section__header reveal" data-reveal>
+            <p class="section__eyebrow">Projects</p>
+            <h2 id="projects-heading" class="section__title gradient-text gradient-text--shift glitch-hover">Highlighted work</h2>
+          </header>
+          <div class="projects__grid">
+            <article class="glass card project reveal tilt-card interactive-card" data-reveal>
+              <div class="project__glow" aria-hidden="true"></div>
+              <div class="project__media">
+                <img
+                  src="assets/projects/iot-smart-energy-prototype.png"
+                  alt="IoT smart energy prototype board with ESP32, sensors, and relays"
+                  width="800"
+                  height="600"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="project__body">
+                <h3 class="project__title">IoT Smart Energy System</h3>
+                <p class="project__meta">
+                  Final Year Project · <time datetime="2024-06-05">5 Jun 2024</time> —
+                  <time datetime="2026-01-02">2 Jan 2026</time>
+                </p>
+                <p class="project__desc">
+                  IoT + web/mobile apps for energy monitoring, device control, and alerts — cloud-backed APIs &amp; DB for
+                  usage history &amp; automation.
+                </p>
+                <ul class="project__tags">
+                  <li>IoT</li>
+                  <li>Cloud</li>
+                  <li>Full-stack</li>
+                  <li>Automation</li>
+                </ul>
+              </div>
+            </article>
+            <article class="glass card project reveal tilt-card interactive-card" data-reveal data-reveal-delay="100">
+              <div class="project__glow project__glow--alt" aria-hidden="true"></div>
+              <div class="project__media">
+                <img
+                  src="assets/projects/pitstop-crm-dashboard.png"
+                  alt="Pitstop CRM dashboard with tickets and analytics"
+                  width="1200"
+                  height="750"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="project__body">
+                <h3 class="project__title">Pitstop CRM</h3>
+                <p class="project__meta">
+                  Ahdus Technology · <time datetime="2026-01-01">Jan 2026</time> — Present
+                </p>
+                <p class="project__desc">
+                  Enterprise CRM — reliable backends &amp; data integrity for an international client in agile delivery.
+                </p>
+                <ul class="project__tags">
+                  <li>Enterprise</li>
+                  <li>NestJS</li>
+                  <li>PostgreSQL</li>
+                  <li>Agile</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt education" id="education" data-cursor-zone="education" aria-labelledby="edu-heading">
+        <div class="container">
+          <header class="section__header reveal" data-reveal>
+            <p class="section__eyebrow">Education</p>
+            <h2 id="edu-heading" class="section__title gradient-text gradient-text--shift glitch-hover">Education &amp; training</h2>
+          </header>
+          <ol class="edu-list">
+            <li class="edu-card glass card reveal interactive-card tilt-card" data-reveal>
+              <h3 class="edu-card__title">Bachelor of Science — Software Engineering</h3>
+              <p class="edu-card__school">National University of Modern Languages (NUML)</p>
+              <p class="edu-card__meta">
+                <time datetime="2022-02-14">Feb 2022</time> —
+                <time datetime="2026-02-14">Feb 2026</time> · Islamabad, Pakistan
+              </p>
+              <p class="edu-card__grade">Grade A</p>
+              <p class="edu-card__thesis"><strong>Thesis:</strong> IoT smart energy &amp; home automation.</p>
+              <a class="edu-card__link magnetic" href="https://numl.edu.pk" target="_blank" rel="noopener noreferrer"
+                >numl.edu.pk</a
+              >
+            </li>
+            <li class="edu-card glass card reveal interactive-card tilt-card" data-reveal data-reveal-delay="80">
+              <h3 class="edu-card__title">Higher Secondary School Certificate (HSSC)</h3>
+              <p class="edu-card__school">Army Public School &amp; College, Rawalpindi Cantt</p>
+              <p class="edu-card__meta">
+                <time datetime="2019-05-01">May 2019</time> —
+                <time datetime="2021-04-13">Apr 2021</time> · Rawalpindi, Pakistan
+              </p>
+              <p class="edu-card__grade">Grade A</p>
+              <p class="edu-card__thesis">
+                <strong>Highlight:</strong> Core Pre-Engineering Academic Foundation.
+              </p>
+              <a class="edu-card__link magnetic" href="https://apsacssectt.edu.pk" target="_blank" rel="noopener noreferrer"
+                >apsacssectt.edu.pk</a
+              >
+            </li>
+            <li class="edu-card glass card reveal interactive-card tilt-card" data-reveal data-reveal-delay="140">
+              <h3 class="edu-card__title">Secondary School Certificate (SSC)</h3>
+              <p class="edu-card__school">F.G. Public School No.1 (Boys), Multan Cantt</p>
+              <p class="edu-card__meta">
+                <time datetime="2017-04-01">Apr 2017</time> —
+                <time datetime="2019-07-09">Jul 2019</time> · Multan, Pakistan
+              </p>
+              <p class="edu-card__grade">Grade A</p>
+              <p class="edu-card__thesis">
+                <strong>Highlight:</strong> Strong Foundation in Computing Logic.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section awards" id="awards" data-cursor-zone="awards" aria-labelledby="awards-heading">
+        <div class="container">
+          <header class="section__header reveal" data-reveal>
+            <p class="section__eyebrow">Recognition</p>
+            <h2 id="awards-heading" class="section__title gradient-text">Awards &amp; achievements</h2>
+          </header>
+          <ul class="awards-grid">
+            <li class="glass card award reveal tilt-card interactive-card" data-reveal>
+              <p class="award__date"><time datetime="2023-11-29">Nov 2023</time></p>
+              <h3 class="award__title">Talent Tribute Award</h3>
+              <p class="award__org">Capital Youth Expo · Pakistan–China Friendship Centre</p>
+              <p class="award__text">Youth expo — recognized for academic excellence &amp; leadership.</p>
+            </li>
+            <li class="glass card award reveal tilt-card interactive-card" data-reveal data-reveal-delay="80">
+              <p class="award__date"><time datetime="2024-09-16">Sep 2024</time></p>
+              <h3 class="award__title">Zindigi Prize — Campus Round Winner</h3>
+              <p class="award__org">Zindigi Prize</p>
+              <p class="award__text">Campus round winner — startup pitch · <strong>30k</strong> prize.</p>
+            </li>
+            <li class="glass card award reveal tilt-card interactive-card" data-reveal data-reveal-delay="160">
+              <p class="award__date"><time datetime="2025-12-16">Dec 2025</time></p>
+              <h3 class="award__title">Prime Minister’s Laptop Scheme</h3>
+              <p class="award__org">Higher Education Commission (HEC), Government of Pakistan</p>
+              <p class="award__text">National merit — laptop award for top academic performance (HEC).</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section section--alt volunteering" id="volunteering" data-cursor-zone="community" aria-labelledby="vol-heading">
+        <div class="container">
+          <header class="section__header reveal" data-reveal>
+            <p class="section__eyebrow">Community</p>
+            <h2 id="vol-heading" class="section__title gradient-text">Volunteering &amp; leadership</h2>
+          </header>
+          <ul class="vol-grid">
+            <li class="glass card vol-card reveal interactive-card tilt-card" data-reveal>
+              <h3 class="vol-card__title">Brand Ambassador — Capital Youth Expo</h3>
+              <p class="vol-card__meta">
+                <time datetime="2023-09-06">6 Sep 2023</time> —
+                <time datetime="2025-04-09">9 Apr 2025</time> · Islamabad
+              </p>
+              <p>Ambassador — events, volunteers, campaigns &amp; logistics for youth summits.</p>
+            </li>
+            <li class="glass card vol-card reveal interactive-card tilt-card" data-reveal data-reveal-delay="80">
+              <h3 class="vol-card__title">Technical Lead — NUML Software Engineering Society (NSES)</h3>
+              <p class="vol-card__meta">
+                <time datetime="2022-06-16">16 Jun 2022</time> —
+                <time datetime="2024-05-07">7 May 2024</time> · NUML
+              </p>
+              <p>Workshops, competitions &amp; campus tech culture — student ↔ industry bridge.</p>
+            </li>
+            <li class="glass card vol-card reveal interactive-card tilt-card" data-reveal data-reveal-delay="160">
+              <h3 class="vol-card__title">Campus Lead — Zindigi Prize</h3>
+              <p class="vol-card__meta">
+                <time datetime="2024-07-16">16 Jul 2024</time> —
+                <time datetime="2025-12-16">16 Dec 2025</time> · NUML, Islamabad
+              </p>
+              <p>Campus lead — team building, campaigns, startup mentoring &amp; organizer liaison.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact" data-cursor-zone="contact" aria-labelledby="contact-heading">
+        <div class="container contact__wrap">
+          <header class="section__header reveal" data-reveal>
+            <p class="section__eyebrow">Contact</p>
+            <h2 id="contact-heading" class="section__title gradient-text gradient-text--shift glitch-hover">Let’s build something reliable</h2>
+            <p class="section__lead reveal" data-reveal data-reveal-delay="60">
+              Open to backend / full-stack roles — email preferred for serious inquiries.
+            </p>
+          </header>
+          <div class="contact__grid contact__grid--single">
+            <div class="contact__side">
+              <div class="contact__visual reveal" data-reveal data-reveal-delay="140" aria-hidden="true">
+                <div class="contact__visual-inner">
+                  <div class="hero-circuit contact-circuit">
+                    <span class="hero-circuit__backglow"></span>
+                    <svg class="hero-circuit__svg" viewBox="0 0 640 360" aria-hidden="true" focusable="false">
+                      <defs>
+                        <linearGradient id="heroCircuitLine" x1="0%" y1="0%" x2="100%" y2="0%">
+                          <stop offset="0%" stop-color="#0ebfe2" stop-opacity="0.18" />
+                          <stop offset="45%" stop-color="#14dfff" stop-opacity="0.95" />
+                          <stop offset="100%" stop-color="#8ef5ff" stop-opacity="0.4" />
+                        </linearGradient>
+                        <linearGradient id="heroCircuitPulse" x1="0%" y1="0%" x2="100%" y2="0%">
+                          <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+                          <stop offset="50%" stop-color="#ffffff" stop-opacity="1" />
+                          <stop offset="100%" stop-color="#00d4ff" stop-opacity="0" />
+                        </linearGradient>
+                        <radialGradient id="heroCircuitCore" cx="50%" cy="50%" r="60%">
+                          <stop offset="0%" stop-color="#143e79" />
+                          <stop offset="70%" stop-color="#0a1f44" />
+                          <stop offset="100%" stop-color="#07122b" />
+                        </radialGradient>
+                        <radialGradient id="heroCircuitCoreGlow" cx="50%" cy="50%" r="70%">
+                          <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.35" />
+                          <stop offset="60%" stop-color="#00d4ff" stop-opacity="0.1" />
+                          <stop offset="100%" stop-color="#00d4ff" stop-opacity="0" />
+                        </radialGradient>
+                        <clipPath id="heroCircuitCenterClip">
+                          <circle cx="320" cy="180" r="54" />
+                        </clipPath>
+                      </defs>
+
+                      <g class="hero-circuit__trace-group">
+                        <path class="hero-circuit__trace-base" d="M320 144 V108 H292 V82 H238 V54" />
+                        <path class="hero-circuit__trace-base hero-circuit__trace-base--pulse" d="M320 144 V108 H292 V82 H238 V54" />
+                        <path class="hero-circuit__trace-base" d="M320 144 V108 H348 V82 H402 V54" />
+                        <path class="hero-circuit__trace-base hero-circuit__trace-base--pulse" style="animation-delay:-1s" d="M320 144 V108 H348 V82 H402 V54" />
+                        <path class="hero-circuit__trace-base" d="M320 156 H374 V132 H448 V104 H534" />
+                        <path class="hero-circuit__trace-base hero-circuit__trace-base--pulse" style="animation-delay:-1.8s" d="M320 156 H374 V132 H448 V104 H534" />
+                        <path class="hero-circuit__trace-base" d="M320 156 H264 V132 H190 V104 H106" />
+                        <path class="hero-circuit__trace-base hero-circuit__trace-base--pulse" style="animation-delay:-2.6s" d="M320 156 H264 V132 H190 V104 H106" />
+                        <path class="hero-circuit__trace-base" d="M320 204 V236 H288 V270 H232 V308" />
+                        <path class="hero-circuit__trace-base hero-circuit__trace-base--pulse" style="animation-delay:-0.7s" d="M320 204 V236 H288 V270 H232 V308" />
+                        <path class="hero-circuit__trace-base" d="M320 204 V236 H352 V270 H408 V308" />
+                        <path class="hero-circuit__trace-base hero-circuit__trace-base--pulse" style="animation-delay:-2.1s" d="M320 204 V236 H352 V270 H408 V308" />
+                        <path class="hero-circuit__trace-base" d="M286 180 H232 V180 H168 V154 H102" />
+                        <path class="hero-circuit__trace-base hero-circuit__trace-base--pulse" style="animation-delay:-3.1s" d="M286 180 H232 V180 H168 V154 H102" />
+                        <path class="hero-circuit__trace-base" d="M354 180 H408 V180 H472 V154 H538" />
+                        <path class="hero-circuit__trace-base hero-circuit__trace-base--pulse" style="animation-delay:-1.3s" d="M354 180 H408 V180 H472 V154 H538" />
+                        <path class="hero-circuit__trace-base" d="M298 156 L272 130 H214 V118 H160 V90" />
+                        <path class="hero-circuit__trace-base hero-circuit__trace-base--pulse" style="animation-delay:-2.4s" d="M298 156 L272 130 H214 V118 H160 V90" />
+                        <path class="hero-circuit__trace-base" d="M342 156 L368 130 H426 V118 H480 V90" />
+                        <path class="hero-circuit__trace-base hero-circuit__trace-base--pulse" style="animation-delay:-0.9s" d="M342 156 L368 130 H426 V118 H480 V90" />
+                        <path class="hero-circuit__trace-base" d="M298 204 L272 230 H214 V242 H160 V270" />
+                        <path class="hero-circuit__trace-base hero-circuit__trace-base--pulse" style="animation-delay:-1.6s" d="M298 204 L272 230 H214 V242 H160 V270" />
+                        <path class="hero-circuit__trace-base" d="M342 204 L368 230 H426 V242 H480 V270" />
+                        <path class="hero-circuit__trace-base hero-circuit__trace-base--pulse" style="animation-delay:-2.9s" d="M342 204 L368 230 H426 V242 H480 V270" />
+                        <path class="hero-circuit__trace-base" d="M320 144 V82 V24" />
+                        <path class="hero-circuit__trace-base hero-circuit__trace-base--pulse" style="animation-delay:-3.6s" d="M320 144 V82 V24" />
+                        <path class="hero-circuit__trace-base" d="M320 204 V278 V336" />
+                        <path class="hero-circuit__trace-base hero-circuit__trace-base--pulse" style="animation-delay:-0.4s" d="M320 204 V278 V336" />
+                      </g>
+
+                      <g class="hero-circuit__micro-group">
+                        <rect class="hero-circuit__micro" x="132" y="84" width="20" height="3" rx="1.5" />
+                        <rect class="hero-circuit__micro" x="136" y="92" width="12" height="3" rx="1.5" />
+                        <rect class="hero-circuit__micro" x="460" y="82" width="22" height="3" rx="1.5" />
+                        <rect class="hero-circuit__micro" x="465" y="90" width="14" height="3" rx="1.5" />
+                        <rect class="hero-circuit__micro" x="140" y="264" width="18" height="3" rx="1.5" />
+                        <rect class="hero-circuit__micro" x="466" y="264" width="20" height="3" rx="1.5" />
+                      </g>
+
+                      <g class="hero-circuit__chip-group">
+                        <g transform="translate(92 82)">
+                          <rect class="hero-circuit__chip-body" x="0" y="0" width="28" height="28" rx="5" />
+                          <rect class="hero-circuit__chip-dot" x="7" y="7" width="5" height="5" rx="1" />
+                          <rect class="hero-circuit__chip-dot" x="16" y="7" width="5" height="5" rx="1" />
+                          <rect class="hero-circuit__chip-dot" x="7" y="16" width="5" height="5" rx="1" />
+                          <rect class="hero-circuit__chip-dot" x="16" y="16" width="5" height="5" rx="1" />
+                        </g>
+                        <g transform="translate(500 80)">
+                          <rect class="hero-circuit__chip-body" x="0" y="0" width="28" height="28" rx="5" />
+                          <rect class="hero-circuit__chip-dot" x="7" y="7" width="5" height="5" rx="1" />
+                          <rect class="hero-circuit__chip-dot" x="16" y="7" width="5" height="5" rx="1" />
+                          <rect class="hero-circuit__chip-dot" x="7" y="16" width="5" height="5" rx="1" />
+                          <rect class="hero-circuit__chip-dot" x="16" y="16" width="5" height="5" rx="1" />
+                        </g>
+                        <g transform="translate(100 248)">
+                          <rect class="hero-circuit__chip-body" x="0" y="0" width="28" height="28" rx="5" />
+                          <rect class="hero-circuit__chip-dot" x="7" y="7" width="5" height="5" rx="1" />
+                          <rect class="hero-circuit__chip-dot" x="16" y="7" width="5" height="5" rx="1" />
+                          <rect class="hero-circuit__chip-dot" x="7" y="16" width="5" height="5" rx="1" />
+                          <rect class="hero-circuit__chip-dot" x="16" y="16" width="5" height="5" rx="1" />
+                        </g>
+                        <g transform="translate(494 250)">
+                          <rect class="hero-circuit__chip-body" x="0" y="0" width="28" height="28" rx="5" />
+                          <rect class="hero-circuit__chip-dot" x="7" y="7" width="5" height="5" rx="1" />
+                          <rect class="hero-circuit__chip-dot" x="16" y="7" width="5" height="5" rx="1" />
+                          <rect class="hero-circuit__chip-dot" x="7" y="16" width="5" height="5" rx="1" />
+                          <rect class="hero-circuit__chip-dot" x="16" y="16" width="5" height="5" rx="1" />
+                        </g>
+                      </g>
+
+                      <g class="hero-circuit__center-group">
+                        <circle class="hero-circuit__ring-halo" cx="320" cy="180" r="86" />
+                        <circle class="hero-circuit__ring-soft" cx="320" cy="180" r="74" />
+                        <circle class="hero-circuit__ring-main" cx="320" cy="180" r="62" />
+                        <circle class="hero-circuit__ring-core" cx="320" cy="180" r="54" />
+                        <g class="hero-circuit__inner-hud" clip-path="url(#heroCircuitCenterClip)">
+                          <circle class="hero-circuit__inner-disc" cx="320" cy="180" r="44" />
+                          <circle class="hero-circuit__inner-grid" cx="320" cy="180" r="30" />
+                          <circle class="hero-circuit__inner-grid hero-circuit__inner-grid--sm" cx="320" cy="180" r="18" />
+                          <circle class="hero-circuit__inner-grid hero-circuit__inner-grid--xs" cx="320" cy="180" r="10" />
+                          <circle class="hero-circuit__inner-orbit" cx="320" cy="180" r="24" />
+                          <line class="hero-circuit__inner-line" x1="272" y1="180" x2="368" y2="180" />
+                          <line class="hero-circuit__inner-line hero-circuit__inner-line--v" x1="320" y1="136" x2="320" y2="224" />
+                          <path class="hero-circuit__inner-tick" d="M320 146 L320 154 M346 180 L338 180 M320 214 L320 206 M294 180 L302 180" />
+                          <path class="hero-circuit__inner-arc" d="M287 156 A42 42 0 0 1 353 153" />
+                          <path class="hero-circuit__inner-arc hero-circuit__inner-arc--2" d="M293 207 A34 34 0 0 0 348 210" />
+                          <path class="hero-circuit__inner-arc hero-circuit__inner-arc--3" d="M302 150 A34 34 0 0 1 339 148" />
+                          <rect class="hero-circuit__inner-bar" x="301" y="166" width="38" height="3" rx="1.5" />
+                          <rect class="hero-circuit__inner-bar hero-circuit__inner-bar--2" x="296" y="192" width="27" height="3" rx="1.5" />
+                          <rect class="hero-circuit__inner-bar hero-circuit__inner-bar--3" x="326" y="192" width="18" height="3" rx="1.5" />
+                          <path class="hero-circuit__inner-wave" d="M291 203 Q296 198 301 203 T311 203 T321 203 T331 203 T341 203 T351 203" />
+                          <rect class="hero-circuit__inner-chip" x="335" y="158" width="10" height="10" rx="2" />
+                          <rect class="hero-circuit__inner-chip hero-circuit__inner-chip--2" x="299" y="186" width="8" height="8" rx="2" />
+                          <circle class="hero-circuit__inner-node" cx="292" cy="170" r="2.5" />
+                          <circle class="hero-circuit__inner-node hero-circuit__inner-node--2" cx="349" cy="188" r="2.5" />
+                          <circle class="hero-circuit__inner-node hero-circuit__inner-node--3" cx="320" cy="180" r="3.5" />
+                        </g>
+                        <circle class="hero-circuit__ring-arc hero-circuit__ring-arc--1" cx="320" cy="180" r="67" />
+                        <circle class="hero-circuit__ring-arc hero-circuit__ring-arc--2" cx="320" cy="180" r="63" />
+                        <circle class="hero-circuit__ring-arc hero-circuit__ring-arc--3" cx="320" cy="180" r="71" />
+                        <circle class="hero-circuit__ring-dots" cx="320" cy="180" r="79" />
+                      </g>
+
+                      <g class="hero-circuit__orbit-dots">
+                        <circle class="hero-circuit__node-dot" cx="320" cy="50" r="4.5" />
+                        <circle class="hero-circuit__node-dot" cx="430" cy="100" r="4.5" />
+                        <circle class="hero-circuit__node-dot" cx="510" cy="180" r="4.5" />
+                        <circle class="hero-circuit__node-dot" cx="430" cy="260" r="4.5" />
+                        <circle class="hero-circuit__node-dot" cx="320" cy="310" r="4.5" />
+                        <circle class="hero-circuit__node-dot" cx="210" cy="260" r="4.5" />
+                        <circle class="hero-circuit__node-dot" cx="100" cy="180" r="4.5" />
+                        <circle class="hero-circuit__node-dot" cx="210" cy="100" r="4.5" />
+                      </g>
+                    </svg>
+                    <span class="hero-circuit__scanline"></span>
+                    <span class="hero-circuit__spark hero-circuit__spark--1"></span>
+                    <span class="hero-circuit__spark hero-circuit__spark--2"></span>
+                    <span class="hero-circuit__spark hero-circuit__spark--3"></span>
+              </div>
+              </div>
+              </div>
+
+              <aside class="contact__aside reveal" data-reveal data-reveal-delay="80">
+              <ul class="contact__list">
+                  <li class="contact__item">
+                    <span class="contact__label contact__label--icon" aria-hidden="true">
+                      <svg class="contact__label-icon" viewBox="0 0 24 24" focusable="false">
+                        <path
+                          fill="currentColor"
+                          d="M3 6.75A1.75 1.75 0 0 1 4.75 5h14.5A1.75 1.75 0 0 1 21 6.75v10.5A1.75 1.75 0 0 1 19.25 19H4.75A1.75 1.75 0 0 1 3 17.25V6.75Zm1.9.2 7.1 5.3 7.1-5.3a.76.76 0 0 0-.35-.08H5.25c-.12 0-.24.03-.35.08Zm14.2 10.15V8.56l-6.55 4.88a.95.95 0 0 1-1.1 0L4.9 8.56v8.54c0 .06.04.1.1.1h14c.06 0 .1-.04.1-.1Z"
+                        />
+                      </svg>
+                    </span>
+                    <span class="visually-hidden">Email</span>
+                    <a
+                      class="contact__item-link"
+                    href="mailto:rajazeeshanhaider2@gmail.com?subject=Portfolio%20inquiry"
+                    title="Open default email app"
+                    >rajazeeshanhaider2@gmail.com</a
+                  >
+                </li>
+                  <li class="contact__item">
+                    <span class="contact__label contact__label--icon" aria-hidden="true">
+                      <svg class="contact__label-icon" viewBox="0 0 24 24" focusable="false">
+                        <path
+                          fill="currentColor"
+                          d="M6.62 3.5h2.02c.34 0 .64.23.72.57l.68 2.9a.75.75 0 0 1-.22.74L8.2 9.25a13.2 13.2 0 0 0 6.55 6.55l1.54-1.62a.75.75 0 0 1 .74-.22l2.9.68c.34.08.57.38.57.72v2.02a1.1 1.1 0 0 1-1.1 1.1h-.8C10.31 19.48 4.52 13.69 4.52 6.1v-.8a1.1 1.1 0 0 1 1.1-1.1Z"
+                        />
+                      </svg>
+                    </span>
+                    <span class="visually-hidden">Phone</span>
+                    <a class="contact__item-link" href="tel:+923175061778">(+92) 317 506 1778</a>
+                </li>
+                  <li class="contact__socials">
+                    <a
+                      class="contact__social-link"
+                      href="https://www.linkedin.com/in/muhammad-zeeshan-haider-21382a362/"
+                      target="_blank"
+                      rel="noreferrer"
+                      aria-label="Open LinkedIn profile"
+                      title="LinkedIn"
+                    >
+                      <svg class="contact__social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <path
+                          fill="currentColor"
+                          d="M6.94 8.5A1.56 1.56 0 1 1 6.94 5.38a1.56 1.56 0 0 1 0 3.12ZM5.6 9.7h2.68V18H5.6V9.7Zm4.35 0h2.57v1.14h.04c.36-.68 1.23-1.4 2.53-1.4 2.7 0 3.2 1.77 3.2 4.08V18H15.6v-3.98c0-.95-.02-2.18-1.33-2.18-1.33 0-1.53 1.04-1.53 2.11V18H9.95V9.7Z"
+                        />
+                      </svg>
+                    </a>
+                    <a
+                      class="contact__social-link"
+                      href="https://github.com/zeeshanhaider-12"
+                      target="_blank"
+                      rel="noreferrer"
+                      aria-label="Open GitHub profile"
+                      title="GitHub"
+                    >
+                      <svg class="contact__social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <path
+                          fill="currentColor"
+                          d="M12 2C6.48 2 2 6.58 2 12.22c0 4.5 2.87 8.32 6.84 9.66.5.1.68-.22.68-.49 0-.24-.01-1.04-.01-1.88-2.78.62-3.37-1.22-3.37-1.22-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.9 1.57 2.35 1.12 2.92.86.09-.67.35-1.12.63-1.37-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.72 0 0 .84-.28 2.75 1.05A9.3 9.3 0 0 1 12 6.7c.85 0 1.71.12 2.5.35 1.9-1.33 2.74-1.05 2.74-1.05.56 1.4.21 2.46.1 2.72.64.72 1.03 1.63 1.03 2.75 0 3.95-2.34 4.82-4.57 5.07.36.32.68.95.68 1.92 0 1.39-.01 2.5-.01 2.84 0 .27.18.59.69.49A10.25 10.25 0 0 0 22 12.22C22 6.58 17.52 2 12 2Z"
+                        />
+                      </svg>
+                    </a>
+                  </li>
+                  <li class="contact__item">
+                    <span class="contact__label contact__label--icon" aria-hidden="true">
+                      <svg class="contact__label-icon" viewBox="0 0 24 24" focusable="false">
+                        <path
+                          fill="currentColor"
+                          d="M12 2.75a6.25 6.25 0 0 1 6.25 6.25c0 4.22-4.54 9.88-5.75 11.3a.65.65 0 0 1-1 0C10.3 18.88 5.75 13.22 5.75 9A6.25 6.25 0 0 1 12 2.75Zm0 8.75A2.5 2.5 0 1 0 12 6.5a2.5 2.5 0 0 0 0 5Z"
+                        />
+                      </svg>
+                    </span>
+                    <span class="visually-hidden">Location</span>
+                    <span class="contact__item-text">Rawalpindi, Pakistan</span>
+                </li>
+              </ul>
+            </aside>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <a class="back-top" id="backTop" href="#top" aria-label="Back to top">↑</a>
+
+    <dialog class="tech-detail-dialog" id="techDetailDialog" aria-labelledby="techDetailTitle">
+      <div class="tech-detail-dialog__inner">
+        <button type="button" class="tech-detail-dialog__close" id="techDetailClose" aria-label="Close details">
+          &times;
+        </button>
+        <h3 id="techDetailTitle"></h3>
+        <p class="tech-detail-dialog__level" id="techDetailLevel"></p>
+        <p class="tech-detail-dialog__body" id="techDetailBody"></p>
+      </div>
+    </dialog>
+
+    <footer class="site-footer">
+      <div class="container footer__inner">
+        <p class="footer__copy">© <span id="year"></span> Muhammad Zeeshan Haider.</p>
+      </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
